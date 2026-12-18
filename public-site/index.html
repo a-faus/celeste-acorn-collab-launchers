@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171123">
+  <meta name="description" content="Separate Celeste browser launchers for the Acorn Collab lobby and each of its maps.">
+  <title>Acorn Collab Map Launchers</title>
+  <link rel="icon" href="./app.webp">
+  <link rel="stylesheet" href="./public.css">
+  <style>
+    body { display:block; }
+    main { width:min(100%,1100px); margin:0 auto; }
+    .map-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; margin:20px 0; }
+    .map-card { border:1px solid #ffffff30; border-radius:14px; padding:16px; background:#101426d9; }
+    .map-card h3 { margin:0 0 8px; font-size:1.05rem; }
+    .map-card p { min-height:42px; margin:0 0 14px; font-size:.9rem; }
+    .map-card .button { width:100%; text-align:center; padding:11px 14px; }
+    .toolbar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+    input { width:min(100%,420px); padding:12px 14px; border:1px solid #ffffff55; border-radius:10px; color:#f6f3ff; background:#111528; font:inherit; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">A COMMUNITY BROWSER LAUNCHER</p>
+    <h1>Acorn Collab</h1>
+    <p>The verified Acorn Collab archive has a lobby and regular maps, with no separate Gym folder. This page gives the lobby and each map its own Play launcher.</p>
+    <p><strong id="launcher-count">Loading map list…</strong></p>
+    <p><a href="https://gamebanana.com/mods/727812" target="_blank" rel="noopener noreferrer">Official Acorn Collab release and credits</a></p>
+    <section class="note">
+      <h2>Lobby start</h2>
+      <div id="lobby" class="map-grid"></div>
+    </section>
+    <section class="note">
+      <h2>Individual maps</h2>
+      <div class="toolbar"><input id="search" type="search" placeholder="Search Acorn maps" aria-label="Search Acorn maps"></div>
+      <div id="maps" class="map-grid"></div>
+    </section>
+    <section class="note">
+      <h2>Downloads and progress</h2>
+      <p>Each launcher fetches the official Acorn Collab map pack and the 52 non-Everest dependencies declared by its mod metadata. The selected direct-start module is small. The shared Celeste browser files and Everest runtime are reused by compatible a-faus launchers in this browser profile.</p>
+      <p>Progress stays in local browser storage on this device and is shared with compatible a-faus launchers. It does not sync between devices or browser profiles. Keep one Celeste game tab open at a time. No Steam or local Celeste installation is needed.</p>
+      <p class="small">The Acorn map pack and required dependencies total about 310 MB on a new browser profile. Available storage and memory can limit browser launches.</p>
+      <a href="./credits.html">Credits, notices, and full dependency list</a>
+    </section>
+  </main>
+  <script type="module">
+    const manifest = await fetch('./acorn-package-manifest.json?acorn-collab-launchers-v1', {cache:'no-cache'}).then(response => {
+      if (!response.ok) throw new Error('Could not load Acorn map list.');
+      return response.json();
+    });
+    const entries = Object.values(manifest.maps);
+    const lobby = entries.find(item => item.type === 'lobby');
+    const maps = entries.filter(item => item.type === 'map');
+    document.querySelector('#launcher-count').textContent = `${entries.length} individual launchers, including ${maps.length} maps and the lobby`;
+    const makeCard = (item, isLobby = false) => {
+      const card = document.createElement('article');
+      card.className = 'map-card';
+      const heading = document.createElement('h3'); heading.textContent = isLobby ? 'Acorn Collab Lobby' : item.label;
+      const detail = document.createElement('p'); detail.textContent = isLobby ? 'Start in the Acorn Collab lobby.' : 'Start this Acorn Collab map directly.';
+      const play = document.createElement('a'); play.className='button'; play.textContent=isLobby?'Play Lobby':'Play Map';
+      play.href=`./game.html?mode=acorn-collab&map=${encodeURIComponent(item.key)}&mods=1&prepatched=1&autoplay=1`;
+      card.append(heading,detail,play);
+      return card;
+    };
+    document.querySelector('#lobby').append(makeCard(lobby,true));
+    const root=document.querySelector('#maps');
+    maps.forEach(item=>root.append(makeCard(item)));
+    document.querySelector('#search').addEventListener('input',event=>{
+      const query=event.target.value.trim().toLowerCase();
+      for (const card of root.children) card.hidden=!card.textContent.toLowerCase().includes(query);
+    });
+  </script>
+</body>
+</html>

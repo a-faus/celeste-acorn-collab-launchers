@@ -1,0 +1,7 @@
+/public-site/data/*.bin
+*.sav
+Saves/
+__pycache__/
+*.py[cod]
+tools/map-autostart/bin/
+tools/map-autostart/obj/

@@ -1,0 +1,954 @@
+{
+  "version": "acorn-collab-launchers-v1",
+  "source": "https://gamebanana.com/mods/727812",
+  "runtimeVersion": "1.6771.0",
+  "requiredModCount": 54,
+  "requiredMods": [
+    {
+      "id": "acorn-acorncollab-0.0.1",
+      "name": "AcornCollab",
+      "file": "AcornCollab.zip",
+      "label": "AcornCollab",
+      "version": "0.0.1",
+      "minimumVersion": "0.0.1",
+      "url": "https://gamebanana.com/mmdl/1883578",
+      "downloadUrl": "https://filecache31.gamebanana.com/mods/acorncollab-10-11.zip",
+      "size": 175977673,
+      "xxHash": "97fe268f0486b49d"
+    },
+    {
+      "id": "acorn-acorncollabcode-1.0.0",
+      "name": "AcornCollabCode",
+      "file": "AcornCollabCode.zip",
+      "label": "AcornCollabCode",
+      "version": "1.0.0",
+      "minimumVersion": "1.0.0",
+      "url": "https://gamebanana.com/mmdl/1848796",
+      "downloadUrl": "https://filecache36.gamebanana.com/mods/acorncollabcode.zip",
+      "size": 36778,
+      "xxHash": "32c2a63988ef48b2"
+    },
+    {
+      "id": "acorn-adamsaddons-1.16.0",
+      "name": "AdamsAddons",
+      "file": "AdamsAddons.zip",
+      "label": "AdamsAddons",
+      "version": "1.16.0",
+      "minimumVersion": "1.15.06",
+      "url": "https://gamebanana.com/mmdl/1916819",
+      "downloadUrl": "https://filecache35.gamebanana.com/mods/adamsaddons_480be.zip",
+      "size": 298502,
+      "xxHash": "5c560af80d3698a8"
+    },
+    {
+      "id": "acorn-adventurehelper-1.6.0",
+      "name": "AdventureHelper",
+      "file": "AdventureHelper.zip",
+      "label": "AdventureHelper",
+      "version": "1.6.0",
+      "minimumVersion": "1.6.0",
+      "url": "https://gamebanana.com/mmdl/1274886",
+      "downloadUrl": "https://filecache43.gamebanana.com/mods/adventurehelper_v160.zip",
+      "size": 88955,
+      "xxHash": "0b8a1cbdd6e54a9b"
+    },
+    {
+      "id": "acorn-arphimigonstoybox-1.4.1",
+      "name": "ArphimigonsToyBox",
+      "file": "ArphimigonsToyBox.zip",
+      "label": "ArphimigonsToyBox",
+      "version": "1.4.1",
+      "minimumVersion": "1.4.1",
+      "url": "https://gamebanana.com/mmdl/1460646",
+      "downloadUrl": "https://filecache28.gamebanana.com/mods/arphimigonstoybox.zip",
+      "size": 23889795,
+      "xxHash": "f27a66bef5698246"
+    },
+    {
+      "id": "acorn-aurorashelper-0.12.7",
+      "name": "AurorasHelper",
+      "file": "AurorasHelper.zip",
+      "label": "AurorasHelper",
+      "version": "0.12.7",
+      "minimumVersion": "0.12.6",
+      "url": "https://gamebanana.com/mmdl/1806718",
+      "downloadUrl": "https://filecache39.gamebanana.com/tools/aurorashelper_28c78.zip",
+      "size": 564361,
+      "xxHash": "6d6f2647a31632b3"
+    },
+    {
+      "id": "acorn-batteries-1.1.4",
+      "name": "Batteries",
+      "file": "Batteries.zip",
+      "label": "Batteries",
+      "version": "1.1.4",
+      "minimumVersion": "1.1.4",
+      "url": "https://gamebanana.com/mmdl/1148461",
+      "downloadUrl": "https://filecache40.gamebanana.com/mods/batteries_v114.zip",
+      "size": 94600,
+      "xxHash": "18045f1ed3aab7a0"
+    },
+    {
+      "id": "acorn-brokemiahelper-1.8.5",
+      "name": "BrokemiaHelper",
+      "file": "BrokemiaHelper.zip",
+      "label": "BrokemiaHelper",
+      "version": "1.8.5",
+      "minimumVersion": "1.8.5",
+      "url": "https://gamebanana.com/mmdl/1562484",
+      "downloadUrl": "https://filecache45.gamebanana.com/mods/brokemiahelper_d9e46.zip",
+      "size": 386366,
+      "xxHash": "1a76f617f3fa0d57"
+    },
+    {
+      "id": "acorn-cherryhelper-1.8.2",
+      "name": "CherryHelper",
+      "file": "CherryHelper.zip",
+      "label": "CherryHelper",
+      "version": "1.8.2",
+      "minimumVersion": "1.8.2",
+      "url": "https://gamebanana.com/mmdl/1471329",
+      "downloadUrl": "https://filecache43.gamebanana.com/mods/cherryhelper_v182.zip",
+      "size": 1344762,
+      "xxHash": "3ea953a8801652a0"
+    },
+    {
+      "id": "acorn-chroniahelper-1.60.10",
+      "name": "ChroniaHelper",
+      "file": "ChroniaHelper.zip",
+      "label": "ChroniaHelper",
+      "version": "1.60.10",
+      "minimumVersion": "1.49.13",
+      "url": "https://gamebanana.com/mmdl/1938835",
+      "downloadUrl": "https://filecache31.gamebanana.com/mods/chroniahelper6010.zip",
+      "size": 7704990,
+      "xxHash": "952b7fa53724f628"
+    },
+    {
+      "id": "acorn-chronohelper-1.3.3",
+      "name": "ChronoHelper",
+      "file": "ChronoHelper.zip",
+      "label": "ChronoHelper",
+      "version": "1.3.3",
+      "minimumVersion": "1.2.9",
+      "url": "https://gamebanana.com/mmdl/1778580",
+      "downloadUrl": "https://filecache46.gamebanana.com/mods/chronohelper133.zip",
+      "size": 778006,
+      "xxHash": "00707a5dc6eb8d60"
+    },
+    {
+      "id": "acorn-collabutils2-1.13.7",
+      "name": "CollabUtils2",
+      "file": "CollabUtils2.zip",
+      "label": "CollabUtils2",
+      "version": "1.13.7",
+      "minimumVersion": "1.12.7",
+      "url": "https://gamebanana.com/mmdl/1914290",
+      "downloadUrl": "https://filecache20.gamebanana.com/mods/collabutils2-b388e871.zip",
+      "size": 5407794,
+      "xxHash": "8abf600a28e9fe3f"
+    },
+    {
+      "id": "acorn-communalhelper-1.25.10",
+      "name": "CommunalHelper",
+      "file": "CommunalHelper.zip",
+      "label": "CommunalHelper",
+      "version": "1.25.10",
+      "minimumVersion": "1.24.5",
+      "url": "https://gamebanana.com/mmdl/1834781",
+      "downloadUrl": "https://filecache41.gamebanana.com/mods/communalhelper-v12510.zip",
+      "size": 20252005,
+      "xxHash": "086cc99978ed1933"
+    },
+    {
+      "id": "acorn-contorthelper-1.5.5",
+      "name": "ContortHelper",
+      "file": "ContortHelper.zip",
+      "label": "ContortHelper",
+      "version": "1.5.5",
+      "minimumVersion": "1.5.5",
+      "url": "https://gamebanana.com/mmdl/544071",
+      "downloadUrl": "https://filecache47.gamebanana.com/mods/contorthelper-155_0619e.zip",
+      "size": 140727,
+      "xxHash": "075ac8f66079dc61"
+    },
+    {
+      "id": "acorn-crystallinehelper-1.17.3",
+      "name": "CrystallineHelper",
+      "file": "CrystallineHelper.zip",
+      "label": "CrystallineHelper",
+      "version": "1.17.3",
+      "minimumVersion": "1.17.2",
+      "url": "https://gamebanana.com/mmdl/1821251",
+      "downloadUrl": "https://filecache41.gamebanana.com/mods/crystallinehelper.zip",
+      "size": 659906,
+      "xxHash": "01f0eaca9fde921b"
+    },
+    {
+      "id": "acorn-djmaphelper-1.13.4",
+      "name": "DJMapHelper",
+      "file": "DJMapHelper.zip",
+      "label": "DJMapHelper",
+      "version": "1.13.4",
+      "minimumVersion": "1.13.4",
+      "url": "https://gamebanana.com/mmdl/1036311",
+      "downloadUrl": "https://filecache36.gamebanana.com/mods/djmaphelper_v1134.zip",
+      "size": 433079,
+      "xxHash": "4a4929ba32ffc38b"
+    },
+    {
+      "id": "acorn-eeveehelper-1.12.6",
+      "name": "EeveeHelper",
+      "file": "EeveeHelper.zip",
+      "label": "EeveeHelper",
+      "version": "1.12.6",
+      "minimumVersion": "1.12.5",
+      "url": "https://gamebanana.com/mmdl/1805368",
+      "downloadUrl": "https://filecache47.gamebanana.com/mods/eeveehelper_v1126_4c307.zip",
+      "size": 220091,
+      "xxHash": "fda3cbe853c3662d"
+    },
+    {
+      "id": "acorn-extendedvariantmode-0.51.3",
+      "name": "ExtendedVariantMode",
+      "file": "ExtendedVariantMode.zip",
+      "label": "ExtendedVariantMode",
+      "version": "0.51.3",
+      "minimumVersion": "0.48.2",
+      "url": "https://gamebanana.com/mmdl/1914263",
+      "downloadUrl": "https://filecache40.gamebanana.com/mods/extendedvariantmode-74db130a.zip",
+      "size": 506228,
+      "xxHash": "0b31b9a2961925c9"
+    },
+    {
+      "id": "acorn-factoryhelper-1.4.1",
+      "name": "FactoryHelper",
+      "file": "FactoryHelper.zip",
+      "label": "FactoryHelper",
+      "version": "1.4.1",
+      "minimumVersion": "1.4.1",
+      "url": "https://gamebanana.com/mmdl/1663903",
+      "downloadUrl": "https://filecache46.gamebanana.com/mods/factoryhelper_141.zip",
+      "size": 8175682,
+      "xxHash": "e03c08ba54aba913"
+    },
+    {
+      "id": "acorn-fancytileentities-1.6.2",
+      "name": "FancyTileEntities",
+      "file": "FancyTileEntities.zip",
+      "label": "FancyTileEntities",
+      "version": "1.6.2",
+      "minimumVersion": "1.6.2",
+      "url": "https://gamebanana.com/mmdl/1569312",
+      "downloadUrl": "https://filecache35.gamebanana.com/mods/fancytileentities.zip",
+      "size": 64653,
+      "xxHash": "c878c875f5aa7c14"
+    },
+    {
+      "id": "acorn-femtohelper-1.16.9",
+      "name": "FemtoHelper",
+      "file": "FemtoHelper.zip",
+      "label": "FemtoHelper",
+      "version": "1.16.9",
+      "minimumVersion": "1.15.12",
+      "url": "https://gamebanana.com/mmdl/1927425",
+      "downloadUrl": "https://filecache45.gamebanana.com/mods/femtohelper_98a3d.zip",
+      "size": 11518677,
+      "xxHash": "15981db78794676e"
+    },
+    {
+      "id": "acorn-flaglinesandsuch-1.6.80",
+      "name": "FlaglinesAndSuch",
+      "file": "FlaglinesAndSuch.zip",
+      "label": "FlaglinesAndSuch",
+      "version": "1.6.80",
+      "minimumVersion": "1.6.65",
+      "url": "https://gamebanana.com/mmdl/1792428",
+      "downloadUrl": "https://filecache41.gamebanana.com/mods/flaglinesandsuch_1_6_80.zip",
+      "size": 700428,
+      "xxHash": "5f4270f1bb89e4dc"
+    },
+    {
+      "id": "acorn-frosthelper-1.81.2",
+      "name": "FrostHelper",
+      "file": "FrostHelper.zip",
+      "label": "FrostHelper",
+      "version": "1.81.2",
+      "minimumVersion": "1.78.0",
+      "url": "https://gamebanana.com/mmdl/1889373",
+      "downloadUrl": "https://filecache42.gamebanana.com/mods/frosthelper1812.zip",
+      "size": 1214494,
+      "xxHash": "2c8ce51b21eda8f2"
+    },
+    {
+      "id": "acorn-gamehelper-1.11.3",
+      "name": "GameHelper",
+      "file": "GameHelper.zip",
+      "label": "GameHelper",
+      "version": "1.11.3",
+      "minimumVersion": "1.11.1",
+      "url": "https://gamebanana.com/mmdl/1705390",
+      "downloadUrl": "https://filecache44.gamebanana.com/mods/gamehelper-main.zip",
+      "size": 571183,
+      "xxHash": "dd2cf608204ab22c"
+    },
+    {
+      "id": "acorn-gravityhelper-1.2.33",
+      "name": "GravityHelper",
+      "file": "GravityHelper.zip",
+      "label": "GravityHelper",
+      "version": "1.2.33",
+      "minimumVersion": "1.2.24",
+      "url": "https://gamebanana.com/mmdl/1896911",
+      "downloadUrl": "https://filecache43.gamebanana.com/mods/gravityhelper_1233.zip",
+      "size": 749634,
+      "xxHash": "cce22b8f5378097f"
+    },
+    {
+      "id": "acorn-honlyhelper-1.7.5",
+      "name": "HonlyHelper",
+      "file": "HonlyHelper.zip",
+      "label": "HonlyHelper",
+      "version": "1.7.5",
+      "minimumVersion": "1.7.5",
+      "url": "https://gamebanana.com/mmdl/1274211",
+      "downloadUrl": "https://filecache52.gamebanana.com/mods/honlyhelper_v175.zip",
+      "size": 1042358,
+      "xxHash": "63cb16d7e31df4d4"
+    },
+    {
+      "id": "acorn-isagrabbag-1.7.3",
+      "name": "IsaGrabBag",
+      "file": "IsaGrabBag.zip",
+      "label": "IsaGrabBag",
+      "version": "1.7.3",
+      "minimumVersion": "1.7.3",
+      "url": "https://gamebanana.com/mmdl/1440334",
+      "downloadUrl": "https://filecache52.gamebanana.com/mods/isagrabbag_v173.zip",
+      "size": 165166,
+      "xxHash": "4cf5445d787bb453"
+    },
+    {
+      "id": "acorn-jackalhelper-1.7.7.1",
+      "name": "JackalHelper",
+      "file": "JackalHelper.zip",
+      "label": "JackalHelper",
+      "version": "1.7.7.1",
+      "minimumVersion": "1.7.6",
+      "url": "https://gamebanana.com/mmdl/1793572",
+      "downloadUrl": "https://filecache42.gamebanana.com/mods/jackalhelper_1771_pub.zip",
+      "size": 9984914,
+      "xxHash": "408982cdf050c9b9"
+    },
+    {
+      "id": "acorn-junglehelper-1.4.11",
+      "name": "JungleHelper",
+      "file": "JungleHelper.zip",
+      "label": "JungleHelper",
+      "version": "1.4.11",
+      "minimumVersion": "1.4.8",
+      "url": "https://gamebanana.com/mmdl/1838638",
+      "downloadUrl": "https://filecache44.gamebanana.com/mods/junglehelper-bb1c1cce.zip",
+      "size": 7584212,
+      "xxHash": "975e78f2ea35bfad"
+    },
+    {
+      "id": "acorn-long-name-helper-by-helen-helen-s-helper-helper-1.9.12",
+      "name": "Long Name Helper by Helen, Helen's Helper, hELPER",
+      "file": "Long Name Helper by Helen, Helen's Helper, hELPER.zip",
+      "label": "Long Name Helper by Helen, Helen's Helper, hELPER",
+      "version": "1.9.12",
+      "minimumVersion": "1.9.12",
+      "url": "https://gamebanana.com/mmdl/1518871",
+      "downloadUrl": "https://filecache36.gamebanana.com/mods/helper_31985.zip",
+      "size": 21448,
+      "xxHash": "3c0030707a6cc400"
+    },
+    {
+      "id": "acorn-luacutscenes-0.2.13",
+      "name": "LuaCutscenes",
+      "file": "LuaCutscenes.zip",
+      "label": "LuaCutscenes",
+      "version": "0.2.13",
+      "minimumVersion": "0.2.13",
+      "url": "https://gamebanana.com/mmdl/1305773",
+      "downloadUrl": "https://filecache42.gamebanana.com/mods/luacutscenes_b0958.zip",
+      "size": 43788,
+      "xxHash": "482b756b4abdbaf3"
+    },
+    {
+      "id": "acorn-lunatichelper-1.1.1",
+      "name": "LunaticHelper",
+      "file": "LunaticHelper.zip",
+      "label": "LunaticHelper",
+      "version": "1.1.1",
+      "minimumVersion": "1.1.1",
+      "url": "https://gamebanana.com/mmdl/466257",
+      "downloadUrl": "https://filecache53.gamebanana.com/mods/lunatichelper-111_eeddc.zip",
+      "size": 931124,
+      "xxHash": "684181314d7be3d6"
+    },
+    {
+      "id": "acorn-lylyrahelper-1.3.37",
+      "name": "LylyraHelper",
+      "file": "LylyraHelper.zip",
+      "label": "LylyraHelper",
+      "version": "1.3.37",
+      "minimumVersion": "1.3.27",
+      "url": "https://gamebanana.com/mmdl/1940355",
+      "downloadUrl": "https://filecache28.gamebanana.com/mods/lylyrahelper_a4561.zip",
+      "size": 4045789,
+      "xxHash": "de8b29b5e509f592"
+    },
+    {
+      "id": "acorn-maxhelpinghand-1.40.12",
+      "name": "MaxHelpingHand",
+      "file": "MaxHelpingHand.zip",
+      "label": "MaxHelpingHand",
+      "version": "1.40.12",
+      "minimumVersion": "1.39.18",
+      "url": "https://gamebanana.com/mmdl/1897055",
+      "downloadUrl": "https://filecache37.gamebanana.com/mods/maddiehelpinghand-b35f42c2.zip",
+      "size": 964757,
+      "xxHash": "9ebd344b37756d67"
+    },
+    {
+      "id": "acorn-maya-s-helper-1.1.3",
+      "name": "Maya's Helper",
+      "file": "Maya's Helper.zip",
+      "label": "Maya's Helper",
+      "version": "1.1.3",
+      "minimumVersion": "1.1.3",
+      "url": "https://gamebanana.com/mmdl/1466312",
+      "downloadUrl": "https://filecache54.gamebanana.com/mods/mayahelper-1bd33d12.zip",
+      "size": 405795,
+      "xxHash": "c67527b812a06b7d"
+    },
+    {
+      "id": "acorn-moredasheline-1.7.1",
+      "name": "MoreDasheline",
+      "file": "MoreDasheline.zip",
+      "label": "MoreDasheline",
+      "version": "1.7.1",
+      "minimumVersion": "1.7.1",
+      "url": "https://gamebanana.com/mmdl/1329041",
+      "downloadUrl": "https://filecache53.gamebanana.com/mods/moredasheline171.zip",
+      "size": 21459,
+      "xxHash": "907d549bea281340"
+    },
+    {
+      "id": "acorn-nerdhelper-1.6.4",
+      "name": "NerdHelper",
+      "file": "NerdHelper.zip",
+      "label": "NerdHelper",
+      "version": "1.6.4",
+      "minimumVersion": "1.6.3",
+      "url": "https://gamebanana.com/mmdl/1720044",
+      "downloadUrl": "https://filecache36.gamebanana.com/mods/nerdhelper_164.zip",
+      "size": 38839,
+      "xxHash": "1dfed2b43dd300f9"
+    },
+    {
+      "id": "acorn-outbackhelper-1.7.3",
+      "name": "OutbackHelper",
+      "file": "OutbackHelper.zip",
+      "label": "OutbackHelper",
+      "version": "1.7.3",
+      "minimumVersion": "1.7.3",
+      "url": "https://gamebanana.com/mmdl/1115940",
+      "downloadUrl": "https://filecache47.gamebanana.com/mods/outbackhelper_v173.zip",
+      "size": 46206,
+      "xxHash": "232e88c56dcd6c63"
+    },
+    {
+      "id": "acorn-pandorasbox-1.0.49",
+      "name": "PandorasBox",
+      "file": "PandorasBox.zip",
+      "label": "PandorasBox",
+      "version": "1.0.49",
+      "minimumVersion": "1.0.49",
+      "url": "https://gamebanana.com/mmdl/1194329",
+      "downloadUrl": "https://filecache28.gamebanana.com/mods/pandorasbox_be3f8.zip",
+      "size": 245309,
+      "xxHash": "f6fd42823a801f81"
+    },
+    {
+      "id": "acorn-prismatichelper-1.12.0",
+      "name": "PrismaticHelper",
+      "file": "PrismaticHelper.zip",
+      "label": "PrismaticHelper",
+      "version": "1.12.0",
+      "minimumVersion": "1.12.0",
+      "url": "https://gamebanana.com/mmdl/1207039",
+      "downloadUrl": "https://filecache28.gamebanana.com/mods/prismatichelperv112.zip",
+      "size": 631533,
+      "xxHash": "2ad56e7c3ca3a77b"
+    },
+    {
+      "id": "acorn-proghelper-1.5.10",
+      "name": "ProgHelper",
+      "file": "ProgHelper.zip",
+      "label": "ProgHelper",
+      "version": "1.5.10",
+      "minimumVersion": "1.5.2",
+      "url": "https://gamebanana.com/mmdl/1866497",
+      "downloadUrl": "https://filecache37.gamebanana.com/mods/proghelper_99e90.zip",
+      "size": 172131,
+      "xxHash": "9c0c4f1161a831b3"
+    },
+    {
+      "id": "acorn-sardine7-1.2.0",
+      "name": "Sardine7",
+      "file": "Sardine7.zip",
+      "label": "Sardine7",
+      "version": "1.2.0",
+      "minimumVersion": "1.2.0",
+      "url": "https://gamebanana.com/mmdl/1276221",
+      "downloadUrl": "https://filecache38.gamebanana.com/mods/sardine7_120.zip",
+      "size": 228761,
+      "xxHash": "ea35fe697468ab86"
+    },
+    {
+      "id": "acorn-shroomhelper-1.2.10",
+      "name": "ShroomHelper",
+      "file": "ShroomHelper.zip",
+      "label": "ShroomHelper",
+      "version": "1.2.10",
+      "minimumVersion": "1.2.10",
+      "url": "https://gamebanana.com/mmdl/1361856",
+      "downloadUrl": "https://filecache42.gamebanana.com/mods/shroomhelper_v1210.zip",
+      "size": 1824703,
+      "xxHash": "97602735bef49da6"
+    },
+    {
+      "id": "acorn-snowless-decals-1.0.0",
+      "name": "Snowless Decals",
+      "file": "Snowless Decals.zip",
+      "label": "Snowless Decals",
+      "version": "1.0.0",
+      "minimumVersion": "1.0.0",
+      "url": "https://gamebanana.com/mmdl/549761",
+      "downloadUrl": "https://filecache44.gamebanana.com/mods/snowless_decals.zip",
+      "size": 17594,
+      "xxHash": "a4678007b0dcd7c3"
+    },
+    {
+      "id": "acorn-sorbethelper-1.9.2",
+      "name": "SorbetHelper",
+      "file": "SorbetHelper.zip",
+      "label": "SorbetHelper",
+      "version": "1.9.2",
+      "minimumVersion": "1.8.3",
+      "url": "https://gamebanana.com/mmdl/1697291",
+      "downloadUrl": "https://filecache41.gamebanana.com/mods/sorbethelper_1_9_2.zip",
+      "size": 387824,
+      "xxHash": "d264481f14480d98"
+    },
+    {
+      "id": "acorn-spirialishelper-1.0.8",
+      "name": "SpirialisHelper",
+      "file": "SpirialisHelper.zip",
+      "label": "SpirialisHelper",
+      "version": "1.0.8",
+      "minimumVersion": "1.0.8",
+      "url": "https://gamebanana.com/mmdl/965693",
+      "downloadUrl": "https://filecache53.gamebanana.com/mods/spirialishelper109.zip",
+      "size": 116013,
+      "xxHash": "4f3b825da1877960"
+    },
+    {
+      "id": "acorn-spooooky-s-asset-pack-1.0.13",
+      "name": "Spooooky's Asset Pack",
+      "file": "Spooooky's Asset Pack.zip",
+      "label": "Spooooky's Asset Pack",
+      "version": "1.0.13",
+      "minimumVersion": "1.0.10",
+      "url": "https://gamebanana.com/mmdl/1802054",
+      "downloadUrl": "https://filecache47.gamebanana.com/mods/spooookysassetpackv1013.zip",
+      "size": 2561806,
+      "xxHash": "835b52b48e68de0b"
+    },
+    {
+      "id": "acorn-stylemaskhelper-1.5.1",
+      "name": "StyleMaskHelper",
+      "file": "StyleMaskHelper.zip",
+      "label": "StyleMaskHelper",
+      "version": "1.5.1",
+      "minimumVersion": "1.4.0",
+      "url": "https://gamebanana.com/mmdl/1828534",
+      "downloadUrl": "https://filecache20.gamebanana.com/mods/stylemaskhelper_d3554.zip",
+      "size": 122325,
+      "xxHash": "37cb154f42a4f947"
+    },
+    {
+      "id": "acorn-vivhelper-1.14.10",
+      "name": "VivHelper",
+      "file": "VivHelper.zip",
+      "label": "VivHelper",
+      "version": "1.14.10",
+      "minimumVersion": "1.14.10",
+      "url": "https://gamebanana.com/mmdl/1374906",
+      "downloadUrl": "https://filecache36.gamebanana.com/mods/vivhelper.zip",
+      "size": 6543567,
+      "xxHash": "87ca6a10426860f2"
+    },
+    {
+      "id": "acorn-vortexhelper-1.2.19",
+      "name": "VortexHelper",
+      "file": "VortexHelper.zip",
+      "label": "VortexHelper",
+      "version": "1.2.19",
+      "minimumVersion": "1.2.19",
+      "url": "https://gamebanana.com/mmdl/1368600",
+      "downloadUrl": "https://filecache35.gamebanana.com/mods/vortexhelper_v1219.zip",
+      "size": 2195976,
+      "xxHash": "4ae9e8fc75c0f24f"
+    },
+    {
+      "id": "acorn-xaphanhelper-1.0.82",
+      "name": "XaphanHelper",
+      "file": "XaphanHelper.zip",
+      "label": "XaphanHelper",
+      "version": "1.0.82",
+      "minimumVersion": "1.0.78",
+      "url": "https://gamebanana.com/mmdl/1922150",
+      "downloadUrl": "https://filecache44.gamebanana.com/mods/xaphanhelper_a6dd4.zip",
+      "size": 7194525,
+      "xxHash": "38a2124d236c0707"
+    },
+    {
+      "id": "acorn-yetanotherhelper-1.2.5",
+      "name": "YetAnotherHelper",
+      "file": "YetAnotherHelper.zip",
+      "label": "YetAnotherHelper",
+      "version": "1.2.5",
+      "minimumVersion": "1.2.5",
+      "url": "https://gamebanana.com/mmdl/1182393",
+      "downloadUrl": "https://filecache28.gamebanana.com/mods/yetanotherhelper125.zip",
+      "size": 53525,
+      "xxHash": "002dad0a7bd327ab"
+    },
+    {
+      "id": "acorn-bitsbolts-1.5.1",
+      "name": "bitsbolts",
+      "file": "bitsbolts.zip",
+      "label": "bitsbolts",
+      "version": "1.5.1",
+      "minimumVersion": "1.4.8",
+      "url": "https://gamebanana.com/mmdl/1758658",
+      "downloadUrl": "https://filecache28.gamebanana.com/mods/libbitsbolts_1_5_1.zip",
+      "size": 708931,
+      "xxHash": "8c3a4be02093399c"
+    }
+  ],
+  "maps": {
+    "lobby": {
+      "key": "lobby",
+      "label": "Lobby",
+      "type": "lobby",
+      "sid": "AcornCollab/0-Lobbies/tree",
+      "module": {
+        "id": "acorn-start-lobby-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Lobby start module",
+        "url": "./mods/MapAutoStart-lobby.zip",
+        "size": 3907,
+        "sha256": "d5c41e44ed5ecab5b71970be4836d8814e4b7d157a05868546b21c5132d00604"
+      }
+    },
+    "1-forgacorn": {
+      "key": "1-forgacorn",
+      "label": "1-ForgAcorn",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/1-ForgAcorn",
+      "module": {
+        "id": "acorn-start-1-forgacorn-v1",
+        "file": "MapAutoStart.zip",
+        "label": "1-ForgAcorn start module",
+        "url": "./mods/MapAutoStart-1-forgacorn.zip",
+        "size": 3901,
+        "sha256": "fb099089e0fa2329b7400bd98e40725cd45d3e6a437474351498d90257c40040"
+      }
+    },
+    "1-rotunmd": {
+      "key": "1-rotunmd",
+      "label": "1-Rotunmd",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/1-Rotunmd",
+      "module": {
+        "id": "acorn-start-1-rotunmd-v1",
+        "file": "MapAutoStart.zip",
+        "label": "1-Rotunmd start module",
+        "url": "./mods/MapAutoStart-1-rotunmd.zip",
+        "size": 3903,
+        "sha256": "43b4471cf7d5d364c1badecb8c4390bc4a97ebc1384e10d286c9ecf754e79a52"
+      }
+    },
+    "54": {
+      "key": "54",
+      "label": "54",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/54",
+      "module": {
+        "id": "acorn-start-54-v1",
+        "file": "MapAutoStart.zip",
+        "label": "54 start module",
+        "url": "./mods/MapAutoStart-54.zip",
+        "size": 3902,
+        "sha256": "88375d7c29a57c14cfc180d1aeda08b9d90156574141389c546028193c058e07"
+      }
+    },
+    "abstract": {
+      "key": "abstract",
+      "label": "Abstract",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/Abstract",
+      "module": {
+        "id": "acorn-start-abstract-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Abstract start module",
+        "url": "./mods/MapAutoStart-abstract.zip",
+        "size": 3904,
+        "sha256": "dddd872dc57bd453370e3c04e49a62c8115e5736c582b352f8e5abac52fc8a38"
+      }
+    },
+    "ahighspeedgameofballin": {
+      "key": "ahighspeedgameofballin",
+      "label": "AHighSpeedGameOfBallin",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/AHighSpeedGameOfBallin",
+      "module": {
+        "id": "acorn-start-ahighspeedgameofballin-v1",
+        "file": "MapAutoStart.zip",
+        "label": "AHighSpeedGameOfBallin start module",
+        "url": "./mods/MapAutoStart-ahighspeedgameofballin.zip",
+        "size": 3921,
+        "sha256": "f3d72b4b165ecd4450f097e1494b875320bdb9759cc467d4f62d056138400ca5"
+      }
+    },
+    "astraladventure": {
+      "key": "astraladventure",
+      "label": "AstralAdventure",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/AstralAdventure",
+      "module": {
+        "id": "acorn-start-astraladventure-v1",
+        "file": "MapAutoStart.zip",
+        "label": "AstralAdventure start module",
+        "url": "./mods/MapAutoStart-astraladventure.zip",
+        "size": 3908,
+        "sha256": "b6620eb864efc90d183085e5e0263c0cfbd335f3626cceb689218b348916f1b5"
+      }
+    },
+    "auroraascent": {
+      "key": "auroraascent",
+      "label": "AuroraAscent",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/AuroraAscent",
+      "module": {
+        "id": "acorn-start-auroraascent-v1",
+        "file": "MapAutoStart.zip",
+        "label": "AuroraAscent start module",
+        "url": "./mods/MapAutoStart-auroraascent.zip",
+        "size": 3908,
+        "sha256": "139dd3b357bc2eae81a84c5239d42e64f18df76bebf6fffdd24f3293eade72a5"
+      }
+    },
+    "booster-temple": {
+      "key": "booster-temple",
+      "label": "Booster Temple",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/Booster Temple",
+      "module": {
+        "id": "acorn-start-booster-temple-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Booster Temple start module",
+        "url": "./mods/MapAutoStart-booster-temple.zip",
+        "size": 3908,
+        "sha256": "caeba1fb49a1013fafeb470a2aa71abab86bebdb4d09517a5b680b3e216dd19e"
+      }
+    },
+    "brokenairway": {
+      "key": "brokenairway",
+      "label": "BrokenAirway",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/BrokenAirway",
+      "module": {
+        "id": "acorn-start-brokenairway-v1",
+        "file": "MapAutoStart.zip",
+        "label": "BrokenAirway start module",
+        "url": "./mods/MapAutoStart-brokenairway.zip",
+        "size": 3906,
+        "sha256": "1d70add3c26538161a0f3179e35697fb0cafcd9549a9f667a506df4101518d96"
+      }
+    },
+    "cosmicvelocity": {
+      "key": "cosmicvelocity",
+      "label": "CosmicVelocity",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/CosmicVelocity",
+      "module": {
+        "id": "acorn-start-cosmicvelocity-v1",
+        "file": "MapAutoStart.zip",
+        "label": "CosmicVelocity start module",
+        "url": "./mods/MapAutoStart-cosmicvelocity.zip",
+        "size": 3911,
+        "sha256": "aab9bfd96b4066b2deb5dddb463b0b61d5763adeba0dd39bc464731d03a665a7"
+      }
+    },
+    "dash-in": {
+      "key": "dash-in",
+      "label": "dash in",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/dash_in",
+      "module": {
+        "id": "acorn-start-dash-in-v1",
+        "file": "MapAutoStart.zip",
+        "label": "dash in start module",
+        "url": "./mods/MapAutoStart-dash-in.zip",
+        "size": 3908,
+        "sha256": "697501cf01a6b0f2df1c260f6344a88e2fe5584c6e0145c37b380d16b00ab44b"
+      }
+    },
+    "dearfishy": {
+      "key": "dearfishy",
+      "label": "DearFishy",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/DearFishy",
+      "module": {
+        "id": "acorn-start-dearfishy-v1",
+        "file": "MapAutoStart.zip",
+        "label": "DearFishy start module",
+        "url": "./mods/MapAutoStart-dearfishy.zip",
+        "size": 3908,
+        "sha256": "b9517892ac1a4d4c9286dc8fe14df9ab354671ab8be01900832b045bc86b4b6d"
+      }
+    },
+    "hyperslam": {
+      "key": "hyperslam",
+      "label": "hyperslam",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/hyperslam",
+      "module": {
+        "id": "acorn-start-hyperslam-v1",
+        "file": "MapAutoStart.zip",
+        "label": "hyperslam start module",
+        "url": "./mods/MapAutoStart-hyperslam.zip",
+        "size": 3909,
+        "sha256": "3bc58cf85185125cdae4be4d3bffc4bbd3013580f47e7d3b1c03a3f0aeabf04f"
+      }
+    },
+    "icy-purgatory": {
+      "key": "icy-purgatory",
+      "label": "Icy Purgatory",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/Icy Purgatory",
+      "module": {
+        "id": "acorn-start-icy-purgatory-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Icy Purgatory start module",
+        "url": "./mods/MapAutoStart-icy-purgatory.zip",
+        "size": 3909,
+        "sha256": "ceb47d116360006b745c819e600797b302f669836039f8566bfa605e88e76950"
+      }
+    },
+    "nextlevel": {
+      "key": "nextlevel",
+      "label": "NextLevel",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/NextLevel",
+      "module": {
+        "id": "acorn-start-nextlevel-v1",
+        "file": "MapAutoStart.zip",
+        "label": "NextLevel start module",
+        "url": "./mods/MapAutoStart-nextlevel.zip",
+        "size": 3905,
+        "sha256": "4a40610676912fe8b7522f321c591e744df8e58c600a10b091950c1824ee756b"
+      }
+    },
+    "nostalgictown": {
+      "key": "nostalgictown",
+      "label": "NostalgicTown",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/NostalgicTown",
+      "module": {
+        "id": "acorn-start-nostalgictown-v1",
+        "file": "MapAutoStart.zip",
+        "label": "NostalgicTown start module",
+        "url": "./mods/MapAutoStart-nostalgictown.zip",
+        "size": 3908,
+        "sha256": "2d3e6dab1d6c8a803cb90c4c15ce6db6e3f74125451df499a60a3ab6b822a4cb"
+      }
+    },
+    "pico9": {
+      "key": "pico9",
+      "label": "PICO9",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/PICO9",
+      "module": {
+        "id": "acorn-start-pico9-v1",
+        "file": "MapAutoStart.zip",
+        "label": "PICO9 start module",
+        "url": "./mods/MapAutoStart-pico9.zip",
+        "size": 3904,
+        "sha256": "a0599ec4e8226fc668c8d6655b9c6420fae580c9e923fdd223453ddc391001d6"
+      }
+    },
+    "skyedust": {
+      "key": "skyedust",
+      "label": "Skyedust",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/Skyedust",
+      "module": {
+        "id": "acorn-start-skyedust-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Skyedust start module",
+        "url": "./mods/MapAutoStart-skyedust.zip",
+        "size": 3901,
+        "sha256": "69e6426f03eaa58167d34ba6cbb06c51407ffbd4f26bca4e86351cc29b78aef8"
+      }
+    },
+    "squished-summit": {
+      "key": "squished-summit",
+      "label": "Squished Summit",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/Squished_Summit",
+      "module": {
+        "id": "acorn-start-squished-summit-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Squished Summit start module",
+        "url": "./mods/MapAutoStart-squished-summit.zip",
+        "size": 3910,
+        "sha256": "4cc0b348ff796ce7caf08ec0de75f1facaa8e435b4bcffaafb0e5146cc6a2fa0"
+      }
+    },
+    "time120": {
+      "key": "time120",
+      "label": "Time120",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/Time120",
+      "module": {
+        "id": "acorn-start-time120-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Time120 start module",
+        "url": "./mods/MapAutoStart-time120.zip",
+        "size": 3906,
+        "sha256": "8501bea2108648c329d308747c940bb878db5c239b3e72970e755e00cad57396"
+      }
+    },
+    "zz-heartside": {
+      "key": "zz-heartside",
+      "label": "ZZ-Heartside",
+      "type": "map",
+      "sid": "AcornCollab/1-Maps/ZZ-Heartside",
+      "module": {
+        "id": "acorn-start-zz-heartside-v1",
+        "file": "MapAutoStart.zip",
+        "label": "ZZ-Heartside start module",
+        "url": "./mods/MapAutoStart-zz-heartside.zip",
+        "size": 3908,
+        "sha256": "e162857303eb98250499225fd75899d315477caaf29ecb84a3b1b87c8db80d0e"
+      }
+    }
+  }
+}

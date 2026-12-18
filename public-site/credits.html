@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Credits and dependencies — Acorn Collab Launchers</title>
+  <link rel="stylesheet" href="./public.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Credits and dependencies</h1>
+    <p>This is an unofficial browser launcher. It is not affiliated with or endorsed by Celeste's developers or the Acorn Collab team.</p>
+    <p><a href="https://gamebanana.com/mods/727812" target="_blank" rel="noopener noreferrer">Official Acorn Collab release</a>. The checked archive contains an Acorn lobby and 21 regular maps. It does not contain a separate Gym map folder, so the launchers are labeled as a lobby and maps.</p>
+    <p>The Celeste game and art belong to their creators. The launcher uses <a href="https://github.com/MercuryWorkshop/celeste-wasm">Webleste</a>, <a href="https://github.com/gzuidhof/coi-serviceworker">coi-serviceworker</a> (<a href="./COI-LICENSE.txt">license notice</a>), Everest 1.6771.0 (<a href="./EVEREST-LICENSE.txt">license notice</a>), and the shared Celeste browser package from <a href="https://github.com/a-faus/celeste-browser">a-faus/celeste-browser</a>.</p>
+    <p>Each launch fetches the official Acorn Collab archive and all 52 non-Everest dependencies listed in its Everest metadata. Everest itself is provided by the browser runtime. Optional tools are not included. The mod archives are not mirrored in this repository.</p>
+    <p>The links below open each package's official Everest update download, with its version and declared minimum.</p>
+    <p id="package-count">Loading dependency list…</p>
+    <ul id="packages"></ul>
+    <p>Game progress stays in browser-local storage on this device. Saves are shared with compatible a-faus launchers in the same browser profile, but never uploaded by this site.</p>
+    <a href="./index.html">Back to Acorn Collab launchers</a>
+  </main>
+  <script type="module">
+    const manifest=await fetch('./acorn-package-manifest.json?acorn-collab-launchers-v1',{cache:'no-cache'}).then(response=>response.json());
+    const packages=manifest.requiredMods;
+    document.querySelector('#package-count').textContent=`${packages.length} official package archives. Total download size ${packages.reduce((n,p)=>n+p.size,0).toLocaleString()} bytes.`;
+    const list=document.querySelector('#packages');
+    for (const pkg of packages) {
+      const row=document.createElement('li');
+      const link=document.createElement('a'); link.href=pkg.url; link.target='_blank'; link.rel='noopener noreferrer'; link.textContent=pkg.name;
+      row.append(link,document.createTextNode(` ${pkg.version} (minimum ${pkg.minimumVersion}, ${pkg.size.toLocaleString()} bytes)`));
+      list.append(row);
+    }
+  </script>
+</body>
+</html>
